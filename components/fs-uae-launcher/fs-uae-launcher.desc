@@ -1,0 +1,6 @@
+FS-UAE Launcher is the graphical front end of the FS-UAE Amiga emulator: it
+sets up configurations (Amiga model, Kickstart, floppies, hard drives, CD-ROMs),
+keeps a list of them and starts fs-uae with the chosen one.  It is the
+release 3.2.35 by Frode Solheim, matching the fs-uae 3.2.35 package of Debian
+and Ubuntu.  The AMIX Installer writes its "AMIX Installer.fs-uae"
+configuration into the launcher's list.
